@@ -22,4 +22,4 @@ There are a lot of fun stuff to develop further and if you have any critics, com
 
 # Do your part
 
-We hope you find this program useful for your study or work. You can help your own city by setting the base network on your city, and compute the scenarios that most likely will help to solve traffic congestion in your city. Share your ideas in social media and compare it with your friends. Talk with your city government about your ideas.
+We hope you find this IFN program useful for your study or work. Share your ideas in social media and compare it with your friends. 
